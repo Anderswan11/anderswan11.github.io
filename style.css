@@ -1,0 +1,67 @@
+:root {
+  --ink: #18222d;
+  --muted: #566371;
+  --line: #d5dce3;
+  --accent: #1d4f91;   /* change this one color to restyle the site */
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 72px 24px;
+  color: var(--ink);
+  background: #fff;
+  font: 400 18px/1.55 Barlow, Arial, sans-serif;
+}
+
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+h1 { font-size: clamp(36px, 6vw, 56px); font-weight: 600; line-height: 1.1; }
+h2 { font-size: 30px; font-weight: 600; line-height: 1.2; }
+h3 { font-size: 18px; font-weight: 600; }
+header p { margin: 12px 0 16px; font-size: 21px; color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+/* List of projects at the top */
+#index { margin-top: 48px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+#index a {
+  display: grid;
+  grid-template-columns: 5fr 4fr 4fr;
+  gap: 0 24px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  text-decoration: none;
+}
+#index strong { color: var(--accent); font-weight: 600; }
+#index a:hover strong { text-decoration: underline; }
+
+/* Each project */
+section { margin-top: 88px; scroll-margin-top: 32px; }
+.where { color: var(--muted); }
+.images { display: flex; gap: 16px; margin: 20px 0 24px; }
+figure { flex: 1 1 0; min-width: 0; }
+figure img {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  outline: 1px solid var(--line);
+}
+figcaption { margin-top: 6px; font-size: 15px; line-height: 1.35; color: var(--muted); }
+.text { display: grid; grid-template-columns: 2fr 1fr; gap: 24px 48px; }
+.text ul { padding-left: 20px; }
+.text li + li { margin-top: 8px; }
+
+/* Phones */
+@media (max-width: 700px) {
+  body { padding: 40px 20px; }
+  #index a, .text { grid-template-columns: 1fr; }
+  section { margin-top: 64px; }
+  .images { flex-direction: column; }
+  figure { flex: none; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
