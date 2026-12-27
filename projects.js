@@ -22,8 +22,8 @@ const projects = [
     tools: "Excel",
     images: [
       ["TS-parts.png", "Thrust Structure Parts CAD"],
-      ["TS-fea.jpg", "FEA Analysis"],
-      ["Vertigo-Aft-Bay.jpg", "Thrust Structure Integration into Vertigo"],
+      ["TS-fea.png", "FEA Analysis"],
+      ["Vertigo-Aft-Bay.png", "Thrust Structure Integration into Vertigo"],
     ],
     points: [
       "Rapidly designed and iterated through 5+ preliminary designs for the Vertigo rocket's thrust structure.",
