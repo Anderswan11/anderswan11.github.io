@@ -30,7 +30,7 @@ const projects = [
       "Performed hand calculations and FEA to mitigate buckling failures under a 1800 lbf load.",
       "Collaborated with 4+ Vertigo sub-teams to ensure proper system integration of the thrust structure.",
     ],
-    result: "Currently finalizing design in preparation for further FEA analysis and internal Preliminary Design Review (PDR).",
+    result: "Design is approved after internal CDR, ready for manufacturing.",
   },
 
   {
