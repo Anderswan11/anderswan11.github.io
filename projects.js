@@ -21,13 +21,13 @@ const projects = [
     where: "Florida Rocket Lab",
     tools: "Excel",
     images: [
-      ["vertigo-calcs.png", "Bolt sizing calculations"],
-      ["vertigo-v4.jpg", "Version 4"],
-      ["vertigo-v5.jpg", "Version 5"],
+      ["TS-parts.png", "Thrust Structure Parts CAD"],
+      ["TS-fea.jpg", "FEA Analysis"],
+      ["Vertigo-Aft-Bay.jpg", "Thrust Structure Integration into Vertigo"],
     ],
     points: [
       "Rapidly designed and iterated through 5+ preliminary designs for the Vertigo rocket's thrust structure.",
-      "Performed hand calculations in Excel to mitigate buckling failures under a 1800 lbf load.",
+      "Performed hand calculations and FEA to mitigate buckling failures under a 1800 lbf load.",
       "Collaborated with 4+ Vertigo sub-teams to ensure proper system integration of the thrust structure.",
     ],
     result: "Currently finalizing design in preparation for further FEA analysis and internal Preliminary Design Review (PDR).",
