@@ -19,7 +19,7 @@ const projects = [
   {
     title: "Vertigo Thrust Structure",
     where: "Florida Rocket Lab",
-    tools: "Excel",
+    tools: "Excel, SolidWorks, ANSYS Mechanical",
     images: [
       ["TS-parts.png", "Thrust Structure Parts CAD"],
       ["TS-fea.png", "FEA Analysis"],
